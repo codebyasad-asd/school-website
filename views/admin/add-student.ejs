@@ -1,0 +1,38 @@
+<a href="/admin/students/add" class="btn btn-success mb-3">+ Add New Student</a>
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white">
+                    <h4>Add New Student</h4>
+                </div>
+                <div class="card-body">
+                    <form action="/admin/students" method="POST">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" name="name" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Roll Number</label>
+                            <input type="text" name="rollNo" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Father's Name</label>
+                            <input type="text" name="fatherName" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Class</label>
+                            <select name="class" class="form-select">
+                                <option value="Hifz">Hifz</option>
+                                <option value="Alim">Alim</option>
+                                <option value="Nazra">Nazra</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-success">Save Student</button>
+                        <a href="/admin/students" class="btn btn-secondary">Cancel</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

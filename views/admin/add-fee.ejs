@@ -1,0 +1,42 @@
+<a href="/admin/fees/add" class="btn btn-primary mb-3">+ Record New Fee</a>
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h4>Submit Monthly Fee</h4>
+                </div>
+                <div class="card-body">
+                    <form action="/admin/fees" method="POST">
+                        <div class="mb-3">
+                            <label class="form-label">Student Name / ID</label>
+                            <input type="text" name="student" class="form-control" placeholder="Enter student name or ID" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Amount (₹)</label>
+                            <input type="number" name="amount" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Fee Month</label>
+                            <select name="month" class="form-select">
+                                <option value="January">January</option>
+                                <option value="February">February</option>
+                                <option value="March">March</option>
+                                <option value="April">April</option>
+                                <option value="May">May</option>
+                                <option value="June">June</option>
+                                <option value="July">July</option>
+                                <option value="August">August</option>
+                                <option value="September">September</option>
+                                <option value="October">October</option>
+                                <option value="November">November</option>
+                                <option value="December">December</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit Payment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
